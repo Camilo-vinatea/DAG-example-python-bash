@@ -42,9 +42,9 @@ El pipeline está compuesto por las siguientes tareas:
 ---
 
 ## 📂 Estructura de directorios
-'''text
+```text
 /home/project/airflow/dags/python_etl/ │ ├── staging/ │   ├── tolldata.tgz │   ├── extracted/ │   │   ├── vehicle-data.csv │   │   ├── tollplaza-data.tsv │   │   ├── payment-data.txt │   ├── csv_data.csv │   ├── tsv_data.csv │   ├── fixed_width_data.csv │   ├── extracted_data.csv │   └── transformed_data.csv └── etl_toll_data_dag.py   # Script principal del DAG
-'''
+```
 
 ---
 

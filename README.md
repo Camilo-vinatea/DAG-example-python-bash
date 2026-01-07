@@ -1,6 +1,6 @@
 # ETL Toll Data Pipeline con Apache Airflow
 
-Este proyecto implementa un **pipeline ETL** utilizando **Apache Airflow**. El flujo descarga un dataset comprimido, lo descomprime, extrae información de diferentes formatos (CSV, TSV y texto de ancho fijo), consolida los datos y finalmente aplica una transformación antes de almacenarlos.
+Este proyecto implementa un **pipeline ETL** utilizando **Apache Airflow**. El flujo descarga un dataset comprimido, lo descomprime, extrae información de diferentes formatos (CSV, TSV y texto de ancho fijo), consolida los datos y finalmente aplica una transformación antes de almacenarlos. Se proporcionan dos versiones, utilizando operadores python y bash en cada caso.
 
 ---
 
